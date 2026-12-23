@@ -1,0 +1,220 @@
+# Why Does Robert Pattinson Call Himself That?
+
+Picture and film credits for the video on [lifemaxxing](https://www.youtube.com/@lifemaxsxing).
+
+This page lists the pictures, films and drawings used under Creative Commons licences. They were cut out, cropped, graded or animated for the film. Pictures under CC BY-SA stay under the same licence in their changed form. Nobody listed here endorses the video. Material in the public domain (CC0 and older) needs no credit and is not listed.
+
+Licences: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). "CC BY" without a number is the licence of the YouTube or archive page itself ([YouTube uses 3.0](https://creativecommons.org/licenses/by/3.0/)).
+
+## Thumbnails
+
+Cut out, black and white or graded, colour and words added. Same licence as the photo.
+
+- Robert Pattinson-65806, Harald Krichel. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson-65806.jpg>
+- Robert Pattinson (7585879038), Gage Skidmore from Peoria, AZ, United States of America. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_(7585879038).jpg>
+- Robert Pattinson (7585879702), Gage Skidmore from Peoria, AZ, United States of America. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_(7585879702).jpg>
+
+## Film
+
+- Robert Pattinson 2009 Oscars, Chrisa Hickey at https://www.flickr.com/photos/chrisahickey/. CC BY 3.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_2009_Oscars.jpg>
+- Robert Pattinson Hôtel de Crillon 2009, Twilight_20091110_Crillon_Hotel_Paris_002.jpg : nicolas genin derivative work: Funkfried333 ( talk ). CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_H%C3%B4tel_de_Crillon_2009.jpg>
+- Twilight 20091110 Crillon Hotel Paris 001, nicolas genin. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Twilight_20091110_Crillon_Hotel_Paris_001.jpg>
+- Twilight 20091110 Crillon Hotel Paris 002, nicolas genin. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Twilight_20091110_Crillon_Hotel_Paris_002.jpg>
+- Twilight 20091110 Crillon Hotel Paris 003, nicolas genin. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Twilight_20091110_Crillon_Hotel_Paris_003.jpg>
+- Twilight 20091110 Crillon Hotel Paris 006, nicolas genin. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Twilight_20091110_Crillon_Hotel_Paris_006.jpg>
+- Twilight 20091110 Crillon Hotel Paris 008 (cropped), nicolas genin. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Twilight_20091110_Crillon_Hotel_Paris_008_(cropped).jpg>
+- Twilight 20091110 Crillon Hotel Paris 008, nicolas genin. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Twilight_20091110_Crillon_Hotel_Paris_008.jpg>
+- Twilight 20091110 Crillon Hotel Paris 009, nicolas genin. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Twilight_20091110_Crillon_Hotel_Paris_009.jpg>
+- Twilight 20091110 Crillon Hotel Paris 010, nicolas genin. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Twilight_20091110_Crillon_Hotel_Paris_010.jpg>
+- ROBERT PATTINSON (5692870559), Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:ROBERT_PATTINSON_(5692870559).jpg>
+- ROBERT PATTINSON (5692870585), Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:ROBERT_PATTINSON_(5692870585).jpg>
+- ROBERT PATTINSON (5693461358), Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:ROBERT_PATTINSON_(5693461358).jpg>
+- ROBERT PATTINSON (5693745668), Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:ROBERT_PATTINSON_(5693745668).jpg>
+- ROBERT PATTINSON (5693745682), Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:ROBERT_PATTINSON_(5693745682).jpg>
+- ROBERT PATTINSON (5693745706), Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:ROBERT_PATTINSON_(5693745706).jpg>
+- ROBERT PATTINSON (5693745720), Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:ROBERT_PATTINSON_(5693745720).jpg>
+- Robert Pattinson 01, Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_01.jpg>
+- Robert Pattinson 03, Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_03.jpg>
+- Robert Pattinson 2, 2011, Elen Nivrae. CC BY 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_2,_2011.jpg>
+- Robert Pattinson 2011, 2, Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_2011,_2.jpg>
+- Robert Pattinson 2011, Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_2011.jpg>
+- Robert Pattinson 3, 2011, Elen Nivrae. CC BY 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_3,_2011.jpg>
+- Robert Pattinson 4, 2011, Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_4,_2011.jpg>
+- Robert Pattinson Comic-Con 2011, Gerald Geronimo. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Comic-Con_2011.jpg>
+- Robert Pattinson May 2011, Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_May_2011.jpg>
+- ROBERT PATTINSON, Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:ROBERT_PATTINSON.jpg>
+- Stars of Twilight CC 2011, Gerald Geronimo at https://www.flickr.com/photos/g155. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Stars_of_Twilight_CC_2011.jpg>
+- WATER FOR ELEPHANTS PREMIER (5693693152), Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:WATER_FOR_ELEPHANTS_PREMIER_(5693693152).jpg>
+- WATER FOR ELEPHANTS ROBERT PATTINSON (5692870659), Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:WATER_FOR_ELEPHANTS_ROBERT_PATTINSON_(5692870659).jpg>
+- WATER FOR ELEPHANTS ROBERT PATTINSON (5692870675), Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:WATER_FOR_ELEPHANTS_ROBERT_PATTINSON_(5692870675).jpg>
+- Cosmopolis Cannes 2012 2, Georges Biard. CC BY-SA 3.0. <https://commons.wikimedia.org/wiki/File:Cosmopolis_Cannes_2012_2.jpg>
+- Robert Pattinson (7585853006), Gage Skidmore from Peoria, AZ, United States of America. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_(7585853006).jpg>
+- Robert Pattinson (7585863760), Gage Skidmore from Peoria, AZ, United States of America. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_(7585863760).jpg>
+- Robert Pattinson (7585877934), Gage Skidmore from Peoria, AZ, United States of America. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_(7585877934).jpg>
+- Robert Pattinson (7585879702), Gage Skidmore from Peoria, AZ, United States of America. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_(7585879702).jpg>
+- Robert Pattinson (7585890276), Gage Skidmore from Peoria, AZ, United States of America. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_(7585890276).jpg>
+- Robert Pattinson (7585891056), Gage Skidmore from Peoria, AZ, United States of America. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_(7585891056).jpg>
+- Robert Pattinson (7585900516), Gage Skidmore from Peoria, AZ, United States of America. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_(7585900516).jpg>
+- Robert Pattinson (7585901400), Gage Skidmore from Peoria, AZ, United States of America. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_(7585901400).jpg>
+- Robert Pattinson (7585907946), Gage Skidmore from Peoria, AZ, United States of America. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_(7585907946).jpg>
+- Robert Pattinson (8112092483), Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_(8112092483).jpg>
+- Robert Pattinson (8112092897), Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_(8112092897).jpg>
+- Robert Pattinson (8112101922) (cropped), Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_(8112101922)_(cropped).jpg>
+- Robert Pattinson (8112101922), Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_(8112101922).jpg>
+- Robert Pattinson (8112103104), Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_(8112103104).jpg>
+- Robert Pattinson (8112303459), Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_(8112303459).jpg>
+- Robert Pattinson (8112312798), Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_(8112312798).jpg>
+- Robert Pattinson (8112313238), Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_(8112313238).jpg>
+- Robert Pattinson 2012, Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_2012.jpg>
+- Robert Pattinson 3, 2012, Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_3,_2012.jpg>
+- Robert Pattinson 5, 2012, Eva Rinaldi. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_5,_2012.jpg>
+- Robert Pattinson by Gage Skidmore, Gage Skidmore. CC BY-SA 3.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_by_Gage_Skidmore.jpg>
+- Robert Pattinson Cannes 2012, Georges Biard. CC BY-SA 3.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Cannes_2012.jpg>
+- Robert Pattinson Comic-Con 2012, Gage Skidmore. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Comic-Con_2012.jpg>
+- RobertPattinson 2012, Romain Brami. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:RobertPattinson_2012.jpg>
+- SDCC Twilight crew 04, Tristan Loper. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:SDCC_Twilight_crew_04.jpg>
+- SDCC Twilight crew 05, Tristan Loper. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:SDCC_Twilight_crew_05.jpg>
+- Taylor Lautner & Robert Pattinson (7585857032), Gage Skidmore from Peoria, AZ, United States of America. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Taylor_Lautner_%26_Robert_Pattinson_(7585857032).jpg>
+- Taylor Lautner, Robert Pattinson & Kristen Stewart (7585905304) (cropped), Gage Skidmore from Peoria, AZ, United States of America. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Taylor_Lautner,_Robert_Pattinson_%26_Kristen_Stewart_(7585905304)_(cropped).jpg>
+- Taylor Lautner, Robert Pattinson & Kristen Stewart (7585906310), Gage Skidmore from Peoria, AZ, United States of America. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Taylor_Lautner,_Robert_Pattinson_%26_Kristen_Stewart_(7585906310).jpg>
+- Robert Pattinson - November 2014 (cropped), Mingle Media TV. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_-_November_2014_(cropped).jpg>
+- Robert Pattinson comic con, Gage Skidmore from Peoria, AZ, United States of America. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_comic_con.jpg>
+- Cast & Crew Photo Call The Lost City of Z Berlinale 2017 01, Maximilian Bühn. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Cast_%26_Crew_Photo_Call_The_Lost_City_of_Z_Berlinale_2017_01.jpg>
+- MJK34283 Robert Pattinson and Charlie Hunnam (The Lost City Of Z, Berlinale 2017) (cropped), Martin Kraft. CC BY-SA 3.0. <https://commons.wikimedia.org/wiki/File:MJK34283_Robert_Pattinson_and_Charlie_Hunnam_(The_Lost_City_Of_Z,_Berlinale_2017)_(cropped).jpg>
+- MJK34286 Robert Pattinson and Charlie Hunnam (The Lost City Of Z, Berlinale 2017), Martin Kraft. CC BY-SA 3.0. <https://commons.wikimedia.org/wiki/File:MJK34286_Robert_Pattinson_and_Charlie_Hunnam_(The_Lost_City_Of_Z,_Berlinale_2017).jpg>
+- MJK34341 Robert Pattinson (The Lost City Of Z, Berlinale 2017) cropped, Martin Kraft. CC BY-SA 3.0. <https://commons.wikimedia.org/wiki/File:MJK34341_Robert_Pattinson_(The_Lost_City_Of_Z,_Berlinale_2017)_cropped.jpg>
+- MJK34341 Robert Pattinson (The Lost City Of Z, Berlinale 2017), Martin Kraft. CC BY-SA 3.0. <https://commons.wikimedia.org/wiki/File:MJK34341_Robert_Pattinson_(The_Lost_City_Of_Z,_Berlinale_2017).jpg>
+- MJK34345 Robert Pattinson (The Lost City Of Z, Berlinale 2017), Martin Kraft. CC BY-SA 3.0. <https://commons.wikimedia.org/wiki/File:MJK34345_Robert_Pattinson_(The_Lost_City_Of_Z,_Berlinale_2017).jpg>
+- MJK34346 Robert Pattinson (The Lost City Of Z, Berlinale 2017), Martin Kraft. CC BY-SA 3.0. <https://commons.wikimedia.org/wiki/File:MJK34346_Robert_Pattinson_(The_Lost_City_Of_Z,_Berlinale_2017).jpg>
+- MJK34350 Robert Pattinson (The Lost City Of Z, Berlinale 2017) (cropped), Martin Kraft. CC BY-SA 3.0. <https://commons.wikimedia.org/wiki/File:MJK34350_Robert_Pattinson_(The_Lost_City_Of_Z,_Berlinale_2017)_(cropped).jpg>
+- MJK34350 Robert Pattinson (The Lost City Of Z, Berlinale 2017), Martin Kraft. CC BY-SA 3.0. <https://commons.wikimedia.org/wiki/File:MJK34350_Robert_Pattinson_(The_Lost_City_Of_Z,_Berlinale_2017).jpg>
+- Robert Pattinson & Charlie Hunnam Photo Call The Lost City of Z Berlinale 2017 02, Maximilian Bühn. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_%26_Charlie_Hunnam_Photo_Call_The_Lost_City_of_Z_Berlinale_2017_02.jpg>
+- Robert Pattinson & Charlie Hunnam Photo Call The Lost City of Z Berlinale 2017 03, Maximilian Bühn. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_%26_Charlie_Hunnam_Photo_Call_The_Lost_City_of_Z_Berlinale_2017_03.jpg>
+- Robert Pattinson & Fans Premiere of The Lost City of Z at Zoo Palast Berlinale 2017 01, Maximilian Bühn. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_%26_Fans_Premiere_of_The_Lost_City_of_Z_at_Zoo_Palast_Berlinale_2017_01.jpg>
+- Robert Pattinson & Fans Premiere of The Lost City of Z at Zoo Palast Berlinale 2017 02, Maximilian Bühn. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_%26_Fans_Premiere_of_The_Lost_City_of_Z_at_Zoo_Palast_Berlinale_2017_02.jpg>
+- Robert Pattinson 2017, Maximilian Bühn. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_2017.jpg>
+- Robert Pattinson at Berlinale 2017, Elena Ringo. CC BY 4.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_at_Berlinale_2017.jpg>
+- Robert Pattinson Deauville 2017 2, Georges Biard. CC BY-SA 3.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Deauville_2017_2.jpg>
+- Robert Pattinson Deauville 2017, Georges Biard. CC BY-SA 3.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Deauville_2017.jpg>
+- Robert Pattinson in Dior Homme at the Premiere of The Lost City of Z , Maximilian Bühn. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_in_Dior_Homme_at_the_Premiere_of_The_Lost_City_of_Z_.jpg>
+- Robert Pattinson Photo Call The Lost City of Z Berlinale 2017 01, Maximilian Bühn. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Photo_Call_The_Lost_City_of_Z_Berlinale_2017_01.jpg>
+- Robert Pattinson Photo Call The Lost City of Z Berlinale 2017 03, Maximilian Bühn. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Photo_Call_The_Lost_City_of_Z_Berlinale_2017_03.jpg>
+- Robert Pattinson Premiere of The Lost City of Z at Zoo Palast Berlinale 2017 01 (cropped), Maximilian Bühn. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Premiere_of_The_Lost_City_of_Z_at_Zoo_Palast_Berlinale_2017_01_(cropped).jpg>
+- Robert Pattinson Premiere of The Lost City of Z at Zoo Palast Berlinale 2017 01, Maximilian Bühn. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Premiere_of_The_Lost_City_of_Z_at_Zoo_Palast_Berlinale_2017_01.jpg>
+- Robert Pattinson Premiere of The Lost City of Z at Zoo Palast Berlinale 2017 02, Maximilian Bühn. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Premiere_of_The_Lost_City_of_Z_at_Zoo_Palast_Berlinale_2017_02.jpg>
+- Robert Pattinson Premiere of The Lost City of Z at Zoo Palast Berlinale 2017 03, Maximilian Bühn. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Premiere_of_The_Lost_City_of_Z_at_Zoo_Palast_Berlinale_2017_03.jpg>
+- Robert Pattinson Premiere of The Lost City of Z at Zoo Palast Berlinale 2017 04, Maximilian Bühn. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Premiere_of_The_Lost_City_of_Z_at_Zoo_Palast_Berlinale_2017_04.jpg>
+- Robert Pattinson Premiere of The Lost City of Z at Zoo Palast Berlinale 2017 05, Maximilian Bühn. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Premiere_of_The_Lost_City_of_Z_at_Zoo_Palast_Berlinale_2017_05.jpg>
+- Robert Pattinson Premiere of The Lost City of Z at Zoo Palast Berlinale 2017 06, Maximilian Bühn. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Premiere_of_The_Lost_City_of_Z_at_Zoo_Palast_Berlinale_2017_06.jpg>
+- Robert Pattinson Press Conference The Lost City of Z Berlinale 2017 01, Maximilian Bühn. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Press_Conference_The_Lost_City_of_Z_Berlinale_2017_01.jpg>
+- Robert Pattinson Press Conference The Lost City of Z Berlinale 2017 02, Maximilian Bühn. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Press_Conference_The_Lost_City_of_Z_Berlinale_2017_02.jpg>
+- Robert Pattinson Press Conference The Lost City of Z Berlinale 2017 03, Maximilian Bühn. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Press_Conference_The_Lost_City_of_Z_Berlinale_2017_03.jpg>
+- Robert Pattinson Press Conference The Lost City of Z Berlinale 2017 04, Maximilian Bühn. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Press_Conference_The_Lost_City_of_Z_Berlinale_2017_04.jpg>
+- MJK 08781 Robert Pattinson (Damsel, Berlinale 2018), Martin Kraft. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:MJK_08781_Robert_Pattinson_(Damsel,_Berlinale_2018).jpg>
+- MJK 08789 Robert Pattinson (Damsel, Berlinale 2018) (cropped), Martin Kraft. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:MJK_08789_Robert_Pattinson_(Damsel,_Berlinale_2018)_(cropped).jpg>
+- MJK 08789 Robert Pattinson (Damsel, Berlinale 2018), Martin Kraft. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:MJK_08789_Robert_Pattinson_(Damsel,_Berlinale_2018).jpg>
+- Robert Pattinson - Damsel - Press Conference (cropped), Diana Ringo. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_-_Damsel_-_Press_Conference_(cropped).jpg>
+- Robert Pattinson - Damsel - Press Conference, Diana Ringo. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_-_Damsel_-_Press_Conference.jpg>
+- Robert Pattinson at the 2018 Berlin Film Festival, Diana Ringo. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_at_the_2018_Berlin_Film_Festival.jpg>
+- ROBERT PATTINSON - MICKEY 17 - SOUTH KOREA, K-POPIT 케이팝잇. CC BY 3.0. <https://commons.wikimedia.org/wiki/File:ROBERT_PATTINSON_-_MICKEY_17_-_SOUTH_KOREA.png>
+- Robert Pattinson at Berlinale 2025 (cropped), Elena Ternovaja. CC BY-SA 3.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_at_Berlinale_2025_(cropped).jpg>
+- Robert Pattinson at Berlinale 2025, Elena Ternovaja. CC BY-SA 3.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_at_Berlinale_2025.jpg>
+- Robert Pattinson in South Korea from "Mickey 17" 01, K-POPIT 케이팝잇. CC BY 3.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_in_South_Korea_from_%22Mickey_17%22_01.png>
+- Robert Pattinson in South Korea from "Mickey 17" 02, K-POPIT 케이팝잇. CC BY 3.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_in_South_Korea_from_%22Mickey_17%22_02.png>
+- Robert Pattinson in South Korea from "Mickey 17" 03, K-POPIT 케이팝잇. CC BY 3.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_in_South_Korea_from_%22Mickey_17%22_03.png>
+- Robert Pattinson-65806, Harald Krichel. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson-65806.jpg>
+- Robert Pattinson-65808, Harald Krichel. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson-65808.jpg>
+- Robert Pattinson Venice Film Festival (3x4 cropped), Colleen Sturtevant. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Venice_Film_Festival_(3x4_cropped).jpg>
+- Flickr - europeanpeoplesparty - EPP Congress Warsaw (972), European People's Party. CC BY 2.0. <https://commons.wikimedia.org/wiki/File:Flickr_-_europeanpeoplesparty_-_EPP_Congress_Warsaw_(972).jpg>
+- Robert Pattinson clip (YouTube ff70wyzwf_o), K-POPIT. CC BY. <https://www.youtube.com/watch?v=ff70wyzwf_o>
+- Interview clip (YouTube SkjbEQwLoaU), MTV UK. CC BY. <https://www.youtube.com/watch?v=SkjbEQwLoaU>
+- man, hatt, balustrad, tofsar, rock, Hansen, Mathias (1823-1905) / Malmö Museum. CC BY 4.0. <https://www.europeana.eu/item/91672/MM_foto_1391177>
+- Biografsalong, Skelleftea museum. CC BY-SA 4.0. <https://www.europeana.eu/item/1465/skm_item_318034>
+- Klassenfoto, Schulklasse, Poets and City Museum Liestal. CC BY-SA 4.0. <https://www.europeana.eu/item/2058611/_kimnet_cho_9531819a_6937_43cd_8692_d750d1059535>
+- The Beach Boys uppträder vid antingen ..., Rafael Olin / Society of Swedish Literature in Finland. CC BY 4.0. <https://www.europeana.eu/item/2021007/__C3_96TA_112_ota112_18_foto_01201>
+- 8188986206_96cf98c6a4_o, fahadali2013 / Flickr. CC BY-SA 2.0. <https://www.flickr.com/photos/94163898@N07/9088795440/>
+- Kristen Stewart with fans at Toronto Film Festival premiere of "On The Road", shot7photos / Flickr. CC BY 2.0. <https://www.flickr.com/photos/87176869@N05/7988768048/>
+- Glenfinnan Viaduct, Paul Heester / Flickr. CC BY 2.0. <https://www.flickr.com/photos/8182614@N08/8962966212/>
+- Pastime Tavern, interior, with Frank Koljer and Walt Nelson behind the bar, Auburn, ca. 1940, IMLS DCC / Flickr. CC BY 2.0. <https://www.flickr.com/photos/42381338@N04/4669555714/>
+- interiør, popkonsert, popgruppe The Horrids, publikum, Ørsted, Henrik / Oslo Museum. CC BY-SA 4.0. <https://www.europeana.eu/item/441/_011014288112>
+- Konsert med The Mojo Blues i Nordstrandshallen., Ørsted, Henrik / Oslo Museum. CC BY-SA 4.0. <https://www.europeana.eu/item/441/_011014286600>
+- Teaterscen., Ilta-Lilja Klockars / Society of Swedish Literature in Finland. CC BY 4.0. <https://www.europeana.eu/item/2021007/__C3_96TA_315__C3_B6ta_315_foto_57>
+- Gezicht op de voorgevels van de huizen Vredenburg 28 (rechts) -31 te Utrecht met een lange rij wachtenden voor de bioscoop Palace Theater (Vredenburg 29)., Fotodienst GAU, fotograaf / The Utrecht Archives. CC BY 4.0. <https://www.europeana.eu/item/257/https___hetutrechtsarchief_nl_beeld_9B53641B928252989B07FD159FC793CC>
+- Reese Witherspoon 2011, Mingle MediaTV at https://www.flickr.com/photos/minglemediatv. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Reese_Witherspoon_2011.jpg>
+- Thames, Lapatia / Flickr. CC BY 2.0. <https://www.flickr.com/photos/51590881@N06/6291549760/>
+- Dúo, hernanpba / Flickr. CC BY-SA 2.0. <https://www.flickr.com/photos/67430875@N03/6965003725/>
+- Theater, Alan Cleaver / Flickr. CC BY 2.0. <https://www.flickr.com/photos/11121568@N06/3405608142/>
+- 1940s Living Room Exhibit, Battleship USS Missouri Memorial, Pearl Harbor, w_lemay. CC BY-SA 2.0. <https://www.flickr.com/photos/59081381@N03/52140974593/>
+- Man, Skelleftea museum. CC BY-SA 4.0. <https://www.europeana.eu/item/1465/skm_item_171422>
+- Pinnstol, Skelleftea museum. CC BY-SA 4.0. <https://www.europeana.eu/item/1465/skm_item_22611>
+- Fortepan #129022, FORTEPAN / Gyimesi Kinga / Bánovszky Miklós. CC BY-SA 3.0. <https://fortepan.hu/en/photos/?id=129022>
+- Fortepan #129035, FORTEPAN / Gyimesi Kinga / Bánovszky Miklós. CC BY-SA 3.0. <https://fortepan.hu/en/photos/?id=129035>
+- Fortepan #129029, FORTEPAN / Gyimesi Kinga / Bánovszky Miklós. CC BY-SA 3.0. <https://fortepan.hu/en/photos/?id=129029>
+- Fortepan #129028, FORTEPAN / Gyimesi Kinga / Bánovszky Miklós. CC BY-SA 3.0. <https://fortepan.hu/en/photos/?id=129028>
+- Interieur van de bioscoop City Theater (Voorstraat 89) te Utrecht: de grote zaal gezien naar het projectiescherm., Fotodienst GAU, fotograaf / The Utrecht Archives. CC BY 4.0. <https://www.europeana.eu/item/257/https___hetutrechtsarchief_nl_beeld_15BE75295D065CE8B20871FA41B1112D>
+- Anti Dandruff Soap A. M. Ostroumov, Dan Rascanu. CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Anti_Dandruff_Soap_A._M._Ostroumov.jpg>
+- Foerstoringsglas (MM16195), Naval Museum, Karlskrona. CC BY 4.0. <https://digitaltmuseum.se/0210211460894>
+- Bolt Court Manicule (London, England), takomabibelot. CC BY 2.0. <https://www.flickr.com/photos/38782010@N00/3037245649/>
+- Running reel to reel tape recorder. Free HD video footage, Unripe Content. CC BY. <https://www.youtube.com/watch?v=3bLXcM4Mpx0>
+- Blindfold game, Nogradveroce, 1938, FORTEPAN / Kinszki Imre. CC BY-SA 3.0. <https://fortepan.hu/en/photos/?id=157655>
+- PET 1180 R 1 LA NY (1940s), Internet Archive 35mm Stock Footage Collection. CC BY. <https://archive.org/details/pet1180r1lany>
+- Barrel (AM 614993-1), unknown. CC BY 4.0. <https://commons.wikimedia.org/wiki/File:Barrel_(AM_614993-1).jpg>
+- Trunk of an oak - geograph.org.uk - 7172624, Bob Harvey. CC BY-SA 2.0. <https://commons.wikimedia.org/wiki/File:Trunk_of_an_oak_-_geograph.org.uk_-_7172624.jpg>
+- First of May 1930 (1958; JOKAHBL3B A41-2).tif, Hugo Sundström. CC BY 4.0. <https://commons.wikimedia.org/wiki/File:First_of_May_1930_(1958;_JOKAHBL3B_A41-2).tif>
+- Laerobok "Aritmetik", Hermods 1937 (SLM 310651), Soermlands museum. CC BY-SA 4.0. <https://sokisamlingar.sormlandsmuseum.se/objects/c24-310651/>
+- Färglåda - SKANM.0139953, Tomas Wiedersheim-Paul, Skansen. CC BY 4.0. <https://commons.wikimedia.org/wiki/File:F%C3%A4rgl%C3%A5da_-_SKANM.0139953.jpg>
+- Koolipink Kihnu muuseumis, Mona-Mia. CC BY-SA 3.0. <https://commons.wikimedia.org/wiki/File:Koolipink_Kihnu_muuseumis.jpg>
+- Björkholmen, Karlskrona., Nordic Museum Foundation. CC BY-SA 4.0. <https://www.europeana.eu/item/91625/nomu_photo_NMAx0045515>
+- Sir John Finch Notebook Wellcome L0046080, unknown. CC BY 4.0. <https://commons.wikimedia.org/wiki/File:Sir_John_Finch_Notebook_Wellcome_L0046080.jpg>
+- Chalkboard in Empty Classroom, ToGa Wanderings. CC BY 2.0. <https://www.flickr.com/photos/69031678@N00/5767892362>
+- Congress Street Bridge Bat Flight Austin, Douglas Bergere. CC BY. <https://www.youtube.com/watch?v=IIzct5wjsJg>
+- Bat - Largest Mammal Population Density in the World. Bracken Bat Cave, Mark Weber. CC BY. <https://www.youtube.com/watch?v=KFYFoury7ss>
+- Vasa simhall., Rafael Olin / Society of Swedish Literature in Finland. CC BY 4.0. <https://www.europeana.eu/item/2021007/__C3_96TA_112_ota112_2_foto_03852>
+- Porträtt i ram, The Gotland Museum. CC BY 4.0. <https://www.europeana.eu/item/1039/S_GOM_object_GFC10570_233>
+- Vaeckarur (skm 9120), Skelleftea museum. CC BY-SA 4.0. <https://samlingar.skellefteamuseum.se/objects/c61-9120/>
+- Vaeckarur (skm 13751), Skelleftea museum. CC BY-SA 4.0. <https://samlingar.skellefteamuseum.se/objects/c61-13751/>
+- Gezicht op een deel van de wijk Kanaleneiland-Zuid, vanaf een flatgebouw aan de Aziëlaan, bij avond; in het midden de Marco Pololaan en op de achtergrond een fl, Burghouts, J.K.J., fotograaf / The Utrecht Archives. CC BY 4.0. <https://www.europeana.eu/item/257/https___hetutrechtsarchief_nl_beeld_86925939D867A9A1E0534701000A9E0D>
+- Darkly Lit Path at Night, richardroyle. CC BY 2.0. <https://www.flickr.com/photos/151294168@N06/27235781378/>
+- Múzeumkert, a felvétel a Magyar Nemzeti Múzeum lépcsőjén készült., Fortepan / Gyulai Gaál Krisztián. CC BY-SA 3.0. <https://fortepan.hu/hu/photos/?id=262361>
+- Freskó étterem., Fortepan / Lencse Zoltán (photo: Tomaj Ernő). CC BY-SA 3.0. <https://fortepan.hu/hu/photos/?id=61214>
+- Flatenbadet, Lundberg, Bengt A; Swedish National Heritage Board. CC BY 4.0. <https://www.europeana.eu/item/808/raa_dokumentation_efc42969_ea46_491d_9c49_bc5665b005b1>
+- Interiør fra Stortinget., Holter, Nils; Oslo Museum. CC BY-SA 4.0. <https://www.europeana.eu/item/441/_021016197271>
+- P70-es személygépkocsi, a Trabant "őse"., Fortepan / Szent-tamási Mihály. CC BY-SA 3.0. <https://fortepan.hu/hu/photos/?id=13811>
+- a Hotel Marina parkolója., Fortepan / Urbán Tamás. CC BY-SA 3.0. <https://fortepan.hu/hu/photos/?id=15845>
+- Árpád út 155. A kép forrását kérjük így adja meg: Fortepan / Budapest Főváros Levéltára. Levéltári jelzet: HU_BFL_XV_19_c_11, Fortepan / Budapest Főváros Levéltára / Városrendezési és Építészeti Osztályának fényképei (photo: A Fővárosi Tanács VB Városrendezési és Építészeti Osztályának). CC BY-SA 3.0. <https://fortepan.hu/hu/photos/?id=102115>
+- Blixt, not named / Swedish National Museum of Science and Technology. CC BY 4.0. <https://www.europeana.eu/item/916118/S_TEK_object_TEKS0058043>
+- Sofa, The Norwegian Museum of Cultural History. CC BY-SA 4.0. <https://www.europeana.eu/item/502/_011023197452>
+- MÁV Árvaház és internátus, hálóterem., Fortepan / Baráth Endre. CC BY-SA 3.0. <https://fortepan.hu/hu/photos/?id=13635>
+- Zagreb - Sveučilišna knjižnica; Dvorana kataloga, Museum of Arts and Crafts, Zagreb. CC BY-SA 4.0. <https://www.europeana.eu/item/378/https___repozitorij_muo_hr__pr_i_id_59227>
+- Hősök tere, Műcsarnok bejárata, Újítási és találmányi kiállítás., Fortepan / UVATERV. CC BY-SA 3.0. <https://fortepan.hu/hu/photos/?id=5281>
+- Speaker at a meeting table, 1938, FORTEPAN / Inkey Tibor. CC BY-SA 3.0. <https://fortepan.hu/en/photos/?id=305150>
+- Stempel, Ukjent / Norwegian Pharmacy Museum. CC BY-SA 4.0. <https://www.europeana.eu/item/746/_021027275929>
+- Bottle, milk (AM 1997.80.37-1), Auckland War Memorial Museum (maker New Zealand Co-operative Dairy Co Ltd). CC BY 4.0. <https://commons.wikimedia.org/wiki/File:Bottle,_milk_(AM_1997.80.37-1).jpg>
+- Toast-2, Rainer Zenz. CC BY-SA 3.0. <https://commons.wikimedia.org/wiki/File:Toast-2.jpg>
+- Küche im Kleinstwohnhaus im Museum, Coppens, Suzy (Fotograf/in) / http://data.europeana.eu/organization/4826. CC BY 4.0. <https://www.europeana.eu/item/1220/item_YJKDUF5W77VJR5O4N5PMCR5R2T7SSLNS>
+- Interieur van het Farmaceutisch Laboratorium (Catharijnesingel 60) te Utrecht: de collegezaal., Fotodienst GAU, fotograaf / http://data.europeana.eu/organization/1118. CC BY 4.0. <https://www.europeana.eu/item/257/https___hetutrechtsarchief_nl_beeld_F9DCCFD599475EE988BBB8F640BE3B23>
+- TV-kamera, Sony Corp. CC BY 4.0. <https://www.europeana.eu/item/916118/S_TEK_object_TEKS0047373>
+- TV-kamera., Rafael Olin. CC BY 4.0. <https://www.europeana.eu/item/2021007/__C3_96TA_112_ota112_1_foto_04823>
+- Skrivbordslampa, Swedish National Museum of Science and Technology. CC BY 4.0. <https://www.europeana.eu/item/916118/S_TEK_object_TEKS0049196>
+- Skrivbordslampa, H.C.F.. CC BY 4.0. <https://www.europeana.eu/item/916118/S_TEK_object_TEKS0049356>
+- Fotogenlampa, Skelleftea museum. CC BY-SA 4.0. <https://www.europeana.eu/item/1465/skm_item_23779>
+- Afbeelding van twee veehandelaren tijdens het onderhandelen bij handslag ("handjeklap") op de veemarkt aan de Croeselaan te Utrecht., Budde, S., fotograaf. CC BY 4.0. <https://www.europeana.eu/item/257/https___hetutrechtsarchief_nl_beeld_B231BE2C5E4E5B4EE0534701000A8E1E>
+- Stoppuhr, Junghans, Schramberg, um 1965, https://term.museum-digital.de/md-de/persinst/72697. CC BY-SA 4.0. <https://www.europeana.eu/item/1406/Museu_ProvidedCHO_museum_digital_59456__technical_number_>
+- Tischstoppuhr Controller, Hanhart, Gütenbach, Schwenningen, um 1980, Hanhart, Adolf. CC BY-SA 4.0. <https://www.europeana.eu/item/1406/Museu_ProvidedCHO_museum_digital_59462__technical_number_>
+- Stoppuhr, Isgus, Schwenningen, um 1920, Schlenker-Grusen, A.. CC BY-SA 4.0. <https://www.europeana.eu/item/1406/Museu_ProvidedCHO_museum_digital_59725__technical_number_>
+- Audio-opnameapparatuur - BANDRECORDER, Netherlands Institute for Sound & Vision. CC BY-SA 4.0. <https://www.europeana.eu/item/2051906/data_euscreenXL_PGM4288539>
+- Grammofon, Kulturparken Småland. CC BY 4.0. <https://www.europeana.eu/item/410/S_KPS_object_M66669>
+- Bleckburk, Wilhelm Becker AB. CC BY 4.0. <https://www.europeana.eu/item/91659/sk_object_SKANM0139832>
+- Afbeelding van waslijnen met wasgoed bij de Oude Haven te Spakenburg (gemeente Bunschoten), tijdens wasdag., Hofland, L.H., fotograaf / http://data.europeana.eu/organization/1118. CC BY 4.0. <https://www.europeana.eu/item/257/https___hetutrechtsarchief_nl_beeld_CDE6499FA4B255FB9A8F88F91E5D3F9B>
+- Stiftsbibliothek St. Gallen - Helmut Klapper, Vorarlberger Landesbibliothek. CC BY 4.0. <https://www.europeana.eu/item/15512/https___id_kulturpool_at_7d1c94bb_b174_40b2_aebf_01ebb32b7948_cho>
+- Audience in Kino-Palatsi cinema in Helsinki in 1930 - Daniel Atelier (Helsinki City Museum). CC BY-SA 4.0. <https://commons.wikimedia.org/wiki/File:Audience_in_Kino-Palatsi_cinema_in_Helsinki_in_1930>
+- Plåster - Adhesive bandage - 2025 - Foto: Jonn Leffmann / Wikipedia. CC BY 4.0. <https://commons.wikimedia.org/wiki/File:Pl%C3%A5ster_-_Adhesive_bandage_-_2025.jpg>
+- Anemone flower in vintage style - Free Public Domain Illustrations by rawpixel. CC BY 2.0. <https://www.flickr.com/photos/153584064@N07/32980770678/>
+- The Botanical magazine, or, Flower-garden displayed (Plate 202) (8560619226).jpg - Curtis, William; Royal Botanic Gardens, Kew.. CC BY 2.0. <https://commons.wikimedia.org/wiki/File:The_Botanical_maga>
+- Hand drawn tiger lily. Original from Biodiversity Heritage Library. Digitally enhanced by rawpixel. - Free Public Domain Illustrations by rawpixel. CC BY 2.0. <https://www.flickr.com/photos/153584064>
+- Antique plant drawn by Pierre-Joseph Redouté(1759-1840 ) by rawpixel.com - Free Public Domain Illustrations by rawpixel. CC BY 2.0. <https://www.flickr.com/photos/153584064@N07/24111676047/>
+- mask, topeng - Photo: Rose-Marie Westling / Museum of Ethnography, Stockholm (SMVK). CC BY 4.0. <https://collections.smvk.se/carlotta-em/web/object/1962397>
+- mask, topeng - Photo: Rose-Marie Westling / Museum of Ethnography, Stockholm (SMVK). CC BY 4.0. <https://collections.smvk.se/carlotta-em/web/object/1962394>
+- mask, topeng - Photo: Rose-Marie Westling / Museum of Ethnography, Stockholm (SMVK). CC BY 4.0. <https://collections.smvk.se/carlotta-em/web/object/1962401>
+- dance mask, mask, topeng, topéng - Photo: Johan Jeppsson / Museum of Ethnography, Stockholm (SMVK). CC BY 4.0. <https://collections.smvk.se/carlotta-em/web/object/1858264>
+- mask, topeng - Photo: Rose-Marie Westling / Museum of Ethnography, Stockholm (SMVK). CC BY 4.0. <https://collections.smvk.se/carlotta-em/web/object/1962393>
