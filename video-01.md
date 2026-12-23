@@ -1,6 +1,6 @@
 # Why Does Robert Pattinson Call Himself That?
 
-Picture and film credits for the video on [lifemaxxing](https://www.youtube.com/@lifemaxsxing).
+Picture and film credits for the [video](https://youtu.be/E4lM5EU33lQ) on [lifemaxxing](https://www.youtube.com/@lifemaxsxing).
 
 This page lists the pictures, films and drawings used under Creative Commons licences. They were cut out, cropped, graded or animated for the film. Pictures under CC BY-SA stay under the same licence in their changed form. Nobody listed here endorses the video. Material in the public domain (CC0 and older) needs no credit and is not listed.
 
